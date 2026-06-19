@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_category.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_admin_dashboard.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\view_header.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\view_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_order.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/dialog_manage_order.xml",
+        "source": "com.shopease.app-main-36:/layout/dialog_manage_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_edit_product.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_edit_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\dialog_customer_detail.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\dialog_customer_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_forgot_password.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\dialog_manage_order.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\dialog_manage_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_order_history.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_order_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_product.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_manage_products.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_manage_products.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_order_line.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_order_line.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_payment.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_checkout.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_payment_details.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_payment_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\dialog_order_confirmation.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\dialog_order_confirmation.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\dialog_order_detail.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\dialog_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_cart.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_customer.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_customer.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\item_admin_product.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\item_admin_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_manage_orders.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_manage_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_cart.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_product_detail.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_add_product.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_add_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_admin_login.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_admin_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-mergeDebugResources-33:\\layout\\activity_manage_customers.xml",
+        "source": "C:\\Users\\ibada\\.gradle\\daemon\\8.10.2\\com.shopease.app-main-36:\\layout\\activity_manage_customers.xml"
+    }
+]

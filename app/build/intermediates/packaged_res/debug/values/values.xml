@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F59E0B</color>
+    <color name="black">#000000</color>
+    <color name="card_1">#2563EB</color>
+    <color name="card_2">#16A34A</color>
+    <color name="card_3">#8B5CF6</color>
+    <color name="card_4">#F59E0B</color>
+    <color name="card_5">#0EA5E9</color>
+    <color name="card_6">#DB2777</color>
+    <color name="dark_blue">#0F172A</color>
+    <color name="gray">#94A3B8</color>
+    <color name="ic_launcher_background">#2563EB</color>
+    <color name="light_gray">#F1F5F9</color>
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1E40AF</color>
+    <color name="primary_variant">#1D4ED8</color>
+    <color name="status_cancelled">#DC2626</color>
+    <color name="status_delivered">#16A34A</color>
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_processing">#3B82F6</color>
+    <color name="status_shipped">#8B5CF6</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="btn_height">52dp</dimen>
+    <dimen name="card_elevation">3dp</dimen>
+    <dimen name="card_radius">14dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <string name="action_add_to_cart">Add to Cart</string>
+    <string name="action_cart">Cart</string>
+    <string name="action_logout">Logout</string>
+    <string name="action_orders">My Orders</string>
+    <string name="action_profile">Profile</string>
+    <string name="app_name">ShopEase</string>
+    <style name="PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:layout_height">@dimen/btn_height</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="StatCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+    <style name="Theme.ShopEase" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/light_gray</item>
+    </style>
+    <style name="Theme.ShopEase.Splash" parent="Theme.ShopEase">
+        <item name="android:windowBackground">@color/dark_blue</item>
+        <item name="android:statusBarColor">@color/dark_blue</item>
+    </style>
+</resources>

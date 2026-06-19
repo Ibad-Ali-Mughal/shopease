@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_cart.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_admin_product.xml",
+        "source": "com.shopease.app-main-36:/layout/item_admin_product.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_checkout.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_checkout.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_product.xml",
+        "source": "com.shopease.app-main-36:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/dialog_manage_order.xml",
+        "source": "com.shopease.app-main-36:/layout/dialog_manage_order.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_admin_login.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_admin_login.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_login.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_order_line.xml",
+        "source": "com.shopease.app-main-36:/layout/item_order_line.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/dialog_customer_detail.xml",
+        "source": "com.shopease.app-main-36:/layout/dialog_customer_detail.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_admin_dashboard.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_cart.xml",
+        "source": "com.shopease.app-main-36:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_register.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_payment_details.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_payment_details.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_edit_product.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_edit_product.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/view_header.xml",
+        "source": "com.shopease.app-main-36:/layout/view_header.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/dialog_order_confirmation.xml",
+        "source": "com.shopease.app-main-36:/layout/dialog_order_confirmation.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_payment.xml",
+        "source": "com.shopease.app-main-36:/layout/item_payment.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_customer.xml",
+        "source": "com.shopease.app-main-36:/layout/item_customer.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_manage_customers.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_manage_customers.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_order_history.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_order_history.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_splash.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_product_detail.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_manage_products.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_manage_products.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_forgot_password.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_manage_orders.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_manage_orders.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_order.xml",
+        "source": "com.shopease.app-main-36:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/item_category.xml",
+        "source": "com.shopease.app-main-36:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/dialog_order_detail.xml",
+        "source": "com.shopease.app-main-36:/layout/dialog_order_detail.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_home.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_profile.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.shopease.app-mergeDebugResources-33:/layout/activity_add_product.xml",
+        "source": "com.shopease.app-main-36:/layout/activity_add_product.xml"
+    }
+]

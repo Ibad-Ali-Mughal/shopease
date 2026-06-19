@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".ShopEaseApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ShopEase"
+        android:usesCleartextTraffic="false"
+        tools:targetApi="31">
+
+        <activity android:name=".ui.SplashActivity" android:exported="true" android:theme="@style/Theme.ShopEase.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Customer auth -->
+        <activity android:name=".ui.auth.LoginActivity" android:exported="false" />
+        <activity android:name=".ui.auth.RegisterActivity" android:exported="false" />
+        <activity android:name=".ui.auth.ForgotPasswordActivity" android:exported="false" />
+
+        <!-- Customer -->
+        <activity android:name=".ui.customer.HomeActivity" android:exported="false" />
+        <activity android:name=".ui.customer.ProductDetailActivity" android:exported="false" />
+        <activity android:name=".ui.customer.CartActivity" android:exported="false" />
+        <activity android:name=".ui.customer.CheckoutActivity" android:exported="false" />
+        <activity android:name=".ui.customer.OrderHistoryActivity" android:exported="false" />
+        <activity android:name=".ui.customer.ProfileActivity" android:exported="false" />
+
+        <!-- Admin -->
+        <activity android:name=".ui.admin.AdminLoginActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".ui.admin.ManageProductsActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AddProductActivity" android:exported="false" />
+        <activity android:name=".ui.admin.EditProductActivity" android:exported="false" />
+        <activity android:name=".ui.admin.ManageOrdersActivity" android:exported="false" />
+        <activity android:name=".ui.admin.ManageCustomersActivity" android:exported="false" />
+        <activity android:name=".ui.admin.PaymentDetailsActivity" android:exported="false" />
+    </application>
+</manifest>

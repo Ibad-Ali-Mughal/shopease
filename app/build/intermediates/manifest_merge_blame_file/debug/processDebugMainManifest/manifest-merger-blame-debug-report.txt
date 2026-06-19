@@ -1,0 +1,247 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.shopease.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:6:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.9.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\e255476a4c42dff7e48fd3b51ad4a402\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+15        android:name="com.shopease.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.9.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\e255476a4c42dff7e48fd3b51ad4a402\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.9.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\e255476a4c42dff7e48fd3b51ad4a402\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.shopease.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.9.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\e255476a4c42dff7e48fd3b51ad4a402\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.9.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\e255476a4c42dff7e48fd3b51ad4a402\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:8:5-48:19
+21        android:name="com.shopease.app.ShopEaseApp"
+21-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:9:9-36
+22        android:allowBackup="true"
+22-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.9.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\e255476a4c42dff7e48fd3b51ad4a402\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:icon="@mipmap/ic_launcher"
+26-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:11:9-43
+27        android:label="@string/app_name"
+27-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:12:9-41
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:13:9-54
+29        android:supportsRtl="true"
+29-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:14:9-35
+30        android:testOnly="true"
+31        android:theme="@style/Theme.ShopEase"
+31-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:15:9-46
+32        android:usesCleartextTraffic="false" >
+32-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:16:9-45
+33        <activity
+33-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:19:9-24:20
+34            android:name="com.shopease.app.ui.SplashActivity"
+34-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:19:19-52
+35            android:exported="true"
+35-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:19:53-76
+36            android:theme="@style/Theme.ShopEase.Splash" >
+36-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:19:77-121
+37            <intent-filter>
+37-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:20:13-23:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:21:17-69
+38-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:21:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:22:17-77
+40-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:22:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <!-- Customer auth -->
+45        <activity
+45-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:27:9-84
+46            android:name="com.shopease.app.ui.auth.LoginActivity"
+46-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:27:19-56
+47            android:exported="false" />
+47-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:27:57-81
+48        <activity
+48-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:28:9-87
+49            android:name="com.shopease.app.ui.auth.RegisterActivity"
+49-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:28:19-59
+50            android:exported="false" />
+50-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:28:60-84
+51        <activity
+51-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:29:9-93
+52            android:name="com.shopease.app.ui.auth.ForgotPasswordActivity"
+52-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:29:19-65
+53            android:exported="false" />
+53-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:29:66-90
+54
+55        <!-- Customer -->
+56        <activity
+56-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:32:9-87
+57            android:name="com.shopease.app.ui.customer.HomeActivity"
+57-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:32:19-59
+58            android:exported="false" />
+58-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:32:60-84
+59        <activity
+59-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:33:9-96
+60            android:name="com.shopease.app.ui.customer.ProductDetailActivity"
+60-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:33:19-68
+61            android:exported="false" />
+61-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:33:69-93
+62        <activity
+62-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:34:9-87
+63            android:name="com.shopease.app.ui.customer.CartActivity"
+63-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:34:19-59
+64            android:exported="false" />
+64-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:34:60-84
+65        <activity
+65-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:35:9-91
+66            android:name="com.shopease.app.ui.customer.CheckoutActivity"
+66-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:35:19-63
+67            android:exported="false" />
+67-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:35:64-88
+68        <activity
+68-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:36:9-95
+69            android:name="com.shopease.app.ui.customer.OrderHistoryActivity"
+69-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:36:19-67
+70            android:exported="false" />
+70-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:36:68-92
+71        <activity
+71-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:37:9-90
+72            android:name="com.shopease.app.ui.customer.ProfileActivity"
+72-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:37:19-62
+73            android:exported="false" />
+73-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:37:63-87
+74
+75        <!-- Admin -->
+76        <activity
+76-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:40:9-90
+77            android:name="com.shopease.app.ui.admin.AdminLoginActivity"
+77-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:40:19-62
+78            android:exported="false" />
+78-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:40:63-87
+79        <activity
+79-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:41:9-94
+80            android:name="com.shopease.app.ui.admin.AdminDashboardActivity"
+80-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:41:19-66
+81            android:exported="false" />
+81-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:41:67-91
+82        <activity
+82-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:42:9-94
+83            android:name="com.shopease.app.ui.admin.ManageProductsActivity"
+83-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:42:19-66
+84            android:exported="false" />
+84-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:42:67-91
+85        <activity
+85-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:43:9-90
+86            android:name="com.shopease.app.ui.admin.AddProductActivity"
+86-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:43:19-62
+87            android:exported="false" />
+87-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:43:63-87
+88        <activity
+88-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:44:9-91
+89            android:name="com.shopease.app.ui.admin.EditProductActivity"
+89-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:44:19-63
+90            android:exported="false" />
+90-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:44:64-88
+91        <activity
+91-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:45:9-92
+92            android:name="com.shopease.app.ui.admin.ManageOrdersActivity"
+92-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:45:19-64
+93            android:exported="false" />
+93-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:45:65-89
+94        <activity
+94-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:46:9-95
+95            android:name="com.shopease.app.ui.admin.ManageCustomersActivity"
+95-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:46:19-67
+96            android:exported="false" />
+96-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:46:68-92
+97        <activity
+97-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:47:9-94
+98            android:name="com.shopease.app.ui.admin.PaymentDetailsActivity"
+98-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:47:19-66
+99            android:exported="false" />
+99-->C:\Users\ibada\Downloads\ShopEase\app\src\main\AndroidManifest.xml:47:67-91
+100
+101        <provider
+101-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\0ce9a801f2bacceeacd8b39ffade1436\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+102            android:name="androidx.startup.InitializationProvider"
+102-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\0ce9a801f2bacceeacd8b39ffade1436\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+103            android:authorities="com.shopease.app.androidx-startup"
+103-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\0ce9a801f2bacceeacd8b39ffade1436\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+104            android:exported="false" >
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\0ce9a801f2bacceeacd8b39ffade1436\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+105            <meta-data
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\0ce9a801f2bacceeacd8b39ffade1436\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+106                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\0ce9a801f2bacceeacd8b39ffade1436\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+107                android:value="androidx.startup" />
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\0ce9a801f2bacceeacd8b39ffade1436\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+108            <meta-data
+108-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ibada\.gradle\caches\8.10.2\transforms\58fdc4bf117fc00de80eec35cc3225bc\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+109                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+109-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ibada\.gradle\caches\8.10.2\transforms\58fdc4bf117fc00de80eec35cc3225bc\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+110                android:value="androidx.startup" />
+110-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ibada\.gradle\caches\8.10.2\transforms\58fdc4bf117fc00de80eec35cc3225bc\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+111            <meta-data
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+112                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+113                android:value="androidx.startup" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+114        </provider>
+115
+116        <receiver
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+117            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+118            android:directBootAware="false"
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+119            android:enabled="true"
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+120            android:exported="true"
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+121            android:permission="android.permission.DUMP" >
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+123                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+126                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+129                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+132                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ibada\.gradle\caches\8.10.2\transforms\4ec503d75cf0f50a78587e8116a6443e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+133            </intent-filter>
+134        </receiver>
+135    </application>
+136
+137</manifest>
